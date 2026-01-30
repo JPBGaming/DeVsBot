@@ -1,0 +1,16 @@
+{
+    "quantidades": {
+        "arvore": 0,
+        "meta": 0,
+        "papoula": 0,
+        "pasta": 0
+    },
+    "total_produzido": 0,
+    "total_vendido": 0,
+    "estoque": 0,
+    "custo_drops": 0,
+    "custo_insumos": 0,
+    "dinheiro_sujo": 0,
+    "lucro_bruto": 0,
+    "lucro_liquido": 0
+}
